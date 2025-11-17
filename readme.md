@@ -5,7 +5,7 @@ uts pemograman web
 Tautan Proyek
 
 
-Link GitHub Repository =https://github.com/Halim0512/UTS_PEMOGRAMAN_WEB1/blob/main/products.html
+Link GitHub Repository =https://github.com/Halim0512/UTS_HALIMWIKOABIYUNNA_24090118
 Link GitHub Pages =https://halim0512.github.io/UTS_PEMOGRAMAN_WEB1/
 
 
