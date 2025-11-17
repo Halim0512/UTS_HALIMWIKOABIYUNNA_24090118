@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-layout">
+        
+        <aside class="sidebar" id="sidebarMenu">
+            <nav>
+                <a href="dashboard.html" class="nav-item active">&#127968; Home</a> 
+                <a href="products.html" class="nav-item">&#9638; Products</a> 
+                <a href="index.html" class="nav-item logout-btn" id="logoutBtn">&#x23FB; Logout</a> 
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <button id="menuToggle" class="menu-toggle">&#9776;</button> 
+            
+            <h2>Dashboard</h2>
+            
+            <div class="card-summary-container">
+                <div class="summary-card">
+                    &#128092; 
+                    <p>Total Products</p>
+                    <h3 id="totalProducts">0</h3>
+                </div>
+                <div class="summary-card">
+                    &#128092; 
+                    <p>Total Sales</p>
+                    <h3 id="totalSales">0</h3>
+                </div>
+                <div class="summary-card">
+                    &#36; 
+                    <p>Total Revenue</p>
+                    <h3 id="totalRevenue">Rp 0</h3>
+                </div>
+            </div>
+
+            <div class="dashboard-actions">
+                <button id="goToProductsBtn" class="btn primary-btn" style="width: auto;">Lihat Data Produk</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
