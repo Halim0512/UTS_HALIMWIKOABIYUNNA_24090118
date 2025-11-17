@@ -6,7 +6,7 @@ Tautan Proyek
 
 
 Link GitHub Repository =https://github.com/Halim0512/UTS_HALIMWIKOABIYUNNA_24090118
-Link GitHub Pages =https://halim0512.github.io/UTS_PEMOGRAMAN_WEB1/
+Link GitHub Pages =https://halim0512.github.io/UTS_HALIMWIKOABIYUNNA_24090118/
 
 
 Aplikasi web ini terdiri dari tiga halaman utama dengan simulasi manajemen data produk 
