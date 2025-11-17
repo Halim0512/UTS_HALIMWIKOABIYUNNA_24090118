@@ -5,8 +5,8 @@ uts pemograman web
 Tautan Proyek
 
 
-Link GitHub Repository =
-Link GitHub Pages =
+Link GitHub Repository =https://github.com/Halim0512/UTS_PEMOGRAMAN_WEB1/blob/main/products.html
+Link GitHub Pages =https://halim0512.github.io/UTS_PEMOGRAMAN_WEB1/
 
 
 Aplikasi web ini terdiri dari tiga halaman utama dengan simulasi manajemen data produk 
